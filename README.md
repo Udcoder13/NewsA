@@ -177,18 +177,17 @@ NewsAggregator/
 2. On the **Home** (News Feed) page, click **Fetch News**.
 3. Confirm new articles appear and duplicates are not added on repeated fetch.
 
-## Database (Supabase / PostgreSQL)
+## Database (PostgreSQL)
 
-For production or Supabase:
+For production:
 
-1. Create a project on [Supabase](https://supabase.com/) and get the connection string.
-2. Set `DATABASE_URL` in `backend/.env`, e.g.:
+1. Set `DATABASE_URL` in `backend/.env`, e.g.:
 
    ```env
    DATABASE_URL=postgres://postgres:[PASSWORD]@db.[PROJECT].supabase.co:5432/postgres
    ```
 
-3. Run migrations: `python manage.py migrate`
+2. Run migrations: `python manage.py migrate`
 
 ## License
 

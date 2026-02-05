@@ -20,7 +20,7 @@ export default function Navbar() {
         <div className="flex items-center gap-6">
           <Link to="/" className="hover:text-slate-200">Home</Link>
           <Link to="/dashboard" className="hover:text-slate-200">Dashboard</Link>
-          <Link to="/weekly-summary" className="hover:text-slate-200">Weekly Summary</Link>
+          <Link to="/weekly-summary" className="hover:text-slate-200">Week Summary</Link>
           {authenticated ? (
             <button
               type="button"
