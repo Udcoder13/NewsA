@@ -57,7 +57,7 @@ class CommentViewSet(viewsets.ModelViewSet):
         return Response(serializer.data)
 
 
-
+#News posts
 class NewsPostList(generics.ListAPIView):
     queryset = NewsPost.objects.all()
     serializer_class = NewsPostListSerializer
@@ -70,11 +70,11 @@ class NewsPostDetail(generics.RetrieveAPIView):
     permission_classes = [AllowAny]
 
 
+#User registration
 class RegisterView(generics.CreateAPIView):
     queryset = User.objects.all()
     serializer_class = UserCreateSerializer
     permission_classes = [AllowAny]
-
 
 
 class NewsFetchView(APIView):
